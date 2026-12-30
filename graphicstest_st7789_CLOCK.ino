@@ -1,6 +1,6 @@
 /************************CLOCK**************************************************
   This is a library for several Adafruit displays based on ST77* drivers.
-
+           FOR:   Arduino IDE Version: 2.3.10
                   ESP32 DEVKIT V1  +  2.8" SPI ST7789 320x240
             Sketch / Include Library/Adafruit ST7735 and ST7789 Library
  ESP32 DEVKIT V1
