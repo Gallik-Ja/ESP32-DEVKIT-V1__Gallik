@@ -2,7 +2,7 @@
   This is a library for several Adafruit displays based on ST77* drivers.
 
                   ESP32 DEVKIT V1  +  2.8" SPI ST7789 320x240
-            File/Examples/Adafruit ST7789 Library/Graphictest ST7789
+            Sketch / Include Library/Adafruit ST7735 and ST7789 Library
  ESP32 DEVKIT V1
  CS  	  15
  RST  	4
